@@ -1,0 +1,6 @@
+{
+  "name": "SLYCE",
+  "description": "بازی مینیمال و بی‌نهایت برش اشکال هندسی به زبان فارسی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

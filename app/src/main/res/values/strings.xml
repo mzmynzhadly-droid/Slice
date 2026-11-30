@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SLYCE</string>
+    <string name="subtitle_endless_slicing">بازی برش بی‌نهایت میوه‌ها</string>
+
+    <string name="menu_play">شروع بازی</string>
+    <string name="menu_records">رکوردها</string>
+    <string name="menu_settings">تنظیمات</string>
+
+    <string name="hud_score">امتیاز</string>
+    <string name="hud_best">رکورد</string>
+    <string name="hud_combo_prefix">کمبو</string>
+    <string name="hud_hint_first_slice">انگشت خود را بکشید و میوه‌ها را ببرید — مراقب بمب‌ها باشید!</string>
+
+    <string name="pause_title">توقف</string>
+    <string name="pause_resume">ادامه</string>
+    <string name="pause_restart">دوباره بازی کن</string>
+    <string name="pause_exit">خروج</string>
+
+    <string name="game_over_title">بازی تمام شد</string>
+    <string name="game_over_new_record">رکورد جدید!</string>
+    <string name="game_over_score">امتیاز</string>
+    <string name="game_over_best_score">بهترین امتیاز</string>
+    <string name="game_over_max_combo">بیشترین کمبو</string>
+    <string name="game_over_retry">دوباره بازی کن</string>
+    <string name="game_over_menu">بازگشت به منو</string>
+
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_sound">صدا</string>
+    <string name="settings_sound_desc">پخش افکت‌های صوتی هنگام برش</string>
+    <string name="settings_haptics">لرزش</string>
+    <string name="settings_haptics_desc">بازخورد لمسی هنگام برخورد تیغه</string>
+    <string name="settings_high_contrast">کنتراست بالا</string>
+    <string name="settings_high_contrast_desc">خطوط ضخیم‌تر و کنتراست واضح‌تر میوه‌ها</string>
+    <string name="settings_on">روشن</string>
+    <string name="settings_off">خاموش</string>
+    <string name="action_back">بازگشت</string>
+
+    <string name="records_title">رکوردها</string>
+    <string name="records_best_score">بهترین امتیاز</string>
+    <string name="records_max_combo">بیشترین کمبو</string>
+    <string name="records_total_slices">مجموع برش‌ها</string>
+    <string name="records_perfect_slices">برش‌های بی‌نقص</string>
+    <string name="records_games_played">تعداد بازی‌ها</string>
+    <string name="records_empty">هنوز رکوردی ثبت نشده است. اولین بازی خود را شروع کنید!</string>
+
+    <string name="cd_pause_button">توقف بازی</string>
+    <string name="cd_back_button">بازگشت</string>
+    <string name="cd_brand_mark">نشان بازی</string>
+</resources>
